@@ -47,6 +47,8 @@ const eduardo = {
 **Back-end & CMS**
 
 ![PHP](https://img.shields.io/badge/PHP-6AA6F8?style=flat-square&logo=php&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-6AA6F8?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-6AA6F8?style=flat-square&logo=express&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-6AA6F8?style=flat-square&logo=wordpress&logoColor=white)
 ![ACF](https://img.shields.io/badge/ACF-6AA6F8?style=flat-square)
 ![WooCommerce](https://img.shields.io/badge/WooCommerce-6AA6F8?style=flat-square&logo=woocommerce&logoColor=white)
@@ -58,6 +60,7 @@ const eduardo = {
 
 ![MySQL](https://img.shields.io/badge/MySQL-6AA6F8?style=flat-square&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-6AA6F8?style=flat-square&logo=sqlite&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-6AA6F8?style=flat-square)
 
 **Ferramentas & DevOps**
 
@@ -66,6 +69,16 @@ const eduardo = {
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-6AA6F8?style=flat-square&logo=githubactions&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-6AA6F8?style=flat-square&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-6AA6F8?style=flat-square&logo=linux&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-6AA6F8?style=flat-square&logo=ubuntu&logoColor=white)
+![WSL](https://img.shields.io/badge/WSL-6AA6F8?style=flat-square)
 ![VS Code](https://img.shields.io/badge/VS_Code-6AA6F8?style=flat-square&logo=visualstudiocode&logoColor=white)
-![DDEV](https://img.shields.io/badge/DDEV-6AA6F8?style=flat-square)
+![Vite](https://img.shields.io/badge/Vite-6AA6F8?style=flat-square&logo=vite&logoColor=white)
+![Yarn](https://img.shields.io/badge/Yarn-6AA6F8?style=flat-square&logo=yarn&logoColor=white)
 ![SSH](https://img.shields.io/badge/SSH-6AA6F8?style=flat-square)
+
+**IA & automação**
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-6AA6F8?style=flat-square&logo=claude&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-6AA6F8?style=flat-square&logo=googlegemini&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-6AA6F8?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-6AA6F8?style=flat-square)
