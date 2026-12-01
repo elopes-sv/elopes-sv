@@ -105,10 +105,12 @@ Projetos web nos quais participei do desenvolvimento, manutenção ou implementa
 
 ---
 
-## 📊 Atividade no GitHub
+## 📊 Estatísticas do GitHub
 
-[![Seguidores](https://img.shields.io/github/followers/elopes-sv?style=for-the-badge&label=Seguidores&logo=github&color=238636)](https://github.com/elopes-sv?tab=followers)
-[![Estrelas](https://img.shields.io/github/stars/elopes-sv?style=for-the-badge&label=Estrelas&logo=github&color=E3B341)](https://github.com/elopes-sv?tab=repositories)
+<p align="left">
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=elopes-sv&show_icons=true&theme=tokyonight&locale=pt-br" alt="Estatísticas do GitHub de Eduardo Lopes" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=elopes-sv&layout=compact&theme=tokyonight&locale=pt-br" alt="Linguagens mais utilizadas nos repositórios" />
+</p>
 
 [🗂️ Repositórios](https://github.com/elopes-sv?tab=repositories) · [📈 Contribuições e atividade](https://github.com/elopes-sv#contribution-graph)
 
