@@ -1,6 +1,6 @@
 # Olá 👋, sou Eduardo Lopes
 
-🚀 **Analista de Sistemas Pleno | Desenvolvimento Web**  
+🚀 **Desenvolvedor Web | Analista de Sistemas Pleno**  
 🇧🇷 São Paulo, Brasil
 
 Sou formado em **Análise e Desenvolvimento de Sistemas** e tenho experiência com desenvolvimento web, análise, sustentação e integração de sistemas.
