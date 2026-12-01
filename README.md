@@ -34,42 +34,38 @@ const eduardo = {
 
 ### `> tech_stack`
 
-![PHP](https://img.shields.io/badge/Dev-PHP-6AA6F8?style=flat&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/Dev-JavaScript-6AA6F8?style=flat&logo=javascript&logoColor=white)
-![HTML5](https://img.shields.io/badge/Dev-HTML5-6AA6F8?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/Dev-CSS3-6AA6F8?style=flat&logo=css&logoColor=white)
-![React](https://img.shields.io/badge/Dev-React-6AA6F8?style=flat&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Dev-Next.js-6AA6F8?style=flat&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Dev-Tailwind_CSS-6AA6F8?style=flat&logo=tailwindcss&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Dev-Bootstrap-6AA6F8?style=flat&logo=bootstrap&logoColor=white)
+**Front-end**
 
-![WordPress](https://img.shields.io/badge/CMS-WordPress-6AA6F8?style=flat&logo=wordpress&logoColor=white)
-![ACF](https://img.shields.io/badge/CMS-ACF-6AA6F8?style=flat)
-![WooCommerce](https://img.shields.io/badge/CMS-WooCommerce-6AA6F8?style=flat&logo=woocommerce&logoColor=white)
-![Elementor](https://img.shields.io/badge/CMS-Elementor-6AA6F8?style=flat&logo=elementor&logoColor=white)
-![HubSpot CMS](https://img.shields.io/badge/CMS-HubSpot_CMS-6AA6F8?style=flat&logo=hubspot&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-6AA6F8?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-6AA6F8?style=flat-square&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-6AA6F8?style=flat-square&logo=javascript&logoColor=white)
+![React](https://img.shields.io/badge/React-6AA6F8?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-6AA6F8?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-6AA6F8?style=flat-square&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-6AA6F8?style=flat-square&logo=bootstrap&logoColor=white)
 
-![MySQL](https://img.shields.io/badge/Dados-MySQL-6AA6F8?style=flat&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/Dados-SQLite-6AA6F8?style=flat&logo=sqlite&logoColor=white)
-![REST API](https://img.shields.io/badge/Dados-REST_API-6AA6F8?style=flat)
+**Back-end & CMS**
 
-![Git](https://img.shields.io/badge/Tools-Git-6AA6F8?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/Tools-GitHub-6AA6F8?style=flat&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/Tools-GitHub_Actions-6AA6F8?style=flat&logo=githubactions&logoColor=white)
-![Docker](https://img.shields.io/badge/Tools-Docker-6AA6F8?style=flat&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Tools-Linux-6AA6F8?style=flat&logo=linux&logoColor=white)
-![VS Code](https://img.shields.io/badge/Tools-VS_Code-6AA6F8?style=flat&logo=visualstudiocode&logoColor=white)
-![DDEV](https://img.shields.io/badge/Tools-DDEV-6AA6F8?style=flat)
-![SSH](https://img.shields.io/badge/Tools-SSH-6AA6F8?style=flat)
+![PHP](https://img.shields.io/badge/PHP-6AA6F8?style=flat-square&logo=php&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-6AA6F8?style=flat-square&logo=wordpress&logoColor=white)
+![ACF](https://img.shields.io/badge/ACF-6AA6F8?style=flat-square)
+![WooCommerce](https://img.shields.io/badge/WooCommerce-6AA6F8?style=flat-square&logo=woocommerce&logoColor=white)
+![Elementor](https://img.shields.io/badge/Elementor-6AA6F8?style=flat-square&logo=elementor&logoColor=white)
+![HubSpot CMS](https://img.shields.io/badge/HubSpot_CMS-6AA6F8?style=flat-square&logo=hubspot&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-6AA6F8?style=flat-square)
 
----
+**Bancos de dados**
 
-### `> top_languages`
+![MySQL](https://img.shields.io/badge/MySQL-6AA6F8?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-6AA6F8?style=flat-square&logo=sqlite&logoColor=white)
 
-<div align="center">
+**Ferramentas & DevOps**
 
-<a href="https://github.com/elopes-sv?tab=repositories">
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=elopes-sv&layout=compact&theme=tokyonight&locale=pt-br" alt="Linguagens mais utilizadas" />
-</a>
-
-</div>
+![Git](https://img.shields.io/badge/Git-6AA6F8?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-6AA6F8?style=flat-square&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-6AA6F8?style=flat-square&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-6AA6F8?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-6AA6F8?style=flat-square&logo=linux&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-6AA6F8?style=flat-square&logo=visualstudiocode&logoColor=white)
+![DDEV](https://img.shields.io/badge/DDEV-6AA6F8?style=flat-square)
+![SSH](https://img.shields.io/badge/SSH-6AA6F8?style=flat-square)
