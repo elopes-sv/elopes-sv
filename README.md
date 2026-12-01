@@ -34,31 +34,42 @@ const eduardo = {
 
 ### `> tech_stack`
 
-<div align="center">
+![PHP](https://img.shields.io/badge/Dev-PHP-6AA6F8?style=flat&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/Dev-JavaScript-6AA6F8?style=flat&logo=javascript&logoColor=white)
+![HTML5](https://img.shields.io/badge/Dev-HTML5-6AA6F8?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/Dev-CSS3-6AA6F8?style=flat&logo=css&logoColor=white)
+![React](https://img.shields.io/badge/Dev-React-6AA6F8?style=flat&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Dev-Next.js-6AA6F8?style=flat&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Dev-Tailwind_CSS-6AA6F8?style=flat&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Dev-Bootstrap-6AA6F8?style=flat&logo=bootstrap&logoColor=white)
 
-**Desenvolvimento web · APIs · Bancos de dados · DevOps**
+![WordPress](https://img.shields.io/badge/CMS-WordPress-6AA6F8?style=flat&logo=wordpress&logoColor=white)
+![ACF](https://img.shields.io/badge/CMS-ACF-6AA6F8?style=flat)
+![WooCommerce](https://img.shields.io/badge/CMS-WooCommerce-6AA6F8?style=flat&logo=woocommerce&logoColor=white)
+![Elementor](https://img.shields.io/badge/CMS-Elementor-6AA6F8?style=flat&logo=elementor&logoColor=white)
+![HubSpot CMS](https://img.shields.io/badge/CMS-HubSpot_CMS-6AA6F8?style=flat&logo=hubspot&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=php,js,wordpress,html,css,react,nextjs,tailwind,bootstrap&theme=dark" alt="PHP, JavaScript, WordPress, HTML, CSS, React, Next.js, Tailwind CSS e Bootstrap" />
+![MySQL](https://img.shields.io/badge/Dados-MySQL-6AA6F8?style=flat&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/Dados-SQLite-6AA6F8?style=flat&logo=sqlite&logoColor=white)
+![REST API](https://img.shields.io/badge/Dados-REST_API-6AA6F8?style=flat)
 
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,docker,linux,git,github,githubactions,vscode&theme=dark" alt="MySQL, SQLite, Docker, Linux, Git, GitHub, GitHub Actions e VS Code" />
-
-</div>
+![Git](https://img.shields.io/badge/Tools-Git-6AA6F8?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/Tools-GitHub-6AA6F8?style=flat&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/Tools-GitHub_Actions-6AA6F8?style=flat&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Tools-Docker-6AA6F8?style=flat&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Tools-Linux-6AA6F8?style=flat&logo=linux&logoColor=white)
+![VS Code](https://img.shields.io/badge/Tools-VS_Code-6AA6F8?style=flat&logo=visualstudiocode&logoColor=white)
+![DDEV](https://img.shields.io/badge/Tools-DDEV-6AA6F8?style=flat)
+![SSH](https://img.shields.io/badge/Tools-SSH-6AA6F8?style=flat)
 
 ---
 
-### `> github_stats`
+### `> top_languages`
 
 <div align="center">
 
-<a href="https://github.com/elopes-sv">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=elopes-sv&show_icons=true&theme=tokyonight&locale=pt-br" alt="Estatísticas do GitHub" />
-</a>
 <a href="https://github.com/elopes-sv?tab=repositories">
   <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=elopes-sv&layout=compact&theme=tokyonight&locale=pt-br" alt="Linguagens mais utilizadas" />
 </a>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=elopes-sv&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&hide_border=true" alt="Gráfico de atividades no GitHub" />
-
-[Repositórios](https://github.com/elopes-sv?tab=repositories) · [Contribuições](https://github.com/elopes-sv#contribution-graph)
 
 </div>
